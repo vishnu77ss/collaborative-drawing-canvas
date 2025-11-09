@@ -6,10 +6,6 @@ This project is a high-performance, real-time multi-user drawing application bui
 
 It demonstrates mastery in client-side Canvas API operations, real-time data serialization, state synchronization, and implementing complex features like global undo/redo.
 
-## Live Demo
-
-[Link to your Vercel/Heroku deployment]
-
 ## Technical Stack
 
 - **Frontend:** Vanilla JavaScript, HTML5 Canvas API, CSS3
@@ -51,9 +47,9 @@ It demonstrates mastery in client-side Canvas API operations, real-time data ser
 
 ## Time Spent on the Project
 
-- **Feature Implementation:** ~ [Estimate your time, e.g., 15] hours
-- **Documentation & Polish:** ~ [Estimate your time, e.g., 5] hours
-- **Total:** ~ [Estimate Total] hours
+- **Feature Implementation:** ~ 15 hours
+- **Documentation & Polish:** ~ 5 hours
+- **Total:** ~ 20 hours
 
 ## Known Limitations / Trade-offs
 
