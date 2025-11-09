@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+   
+  <head>
+       
+    <meta charset="UTF-8" />
+       
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+       
+    <title>Real-Time Collaborative Drawing Canvas</title>
+       
+    <link rel="stylesheet" href="style.css" />
+     
+  </head>
+   
+  <body>
+       
+    <div id="app-container">
+           
+      <h1>Collaborative Drawing</h1>
+           
+      <div id="controls">
+        <div class="color-picker">
+          <button
+            class="color-btn active"
+            style="background-color: #ffffff"
+            data-color="#ffffff"
+            title="White"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #000000"
+            data-color="#000000"
+            title="Black"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #e74c3c"
+            data-color="#e74c3c"
+            title="Red"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #3498db"
+            data-color="#3498db"
+            title="Blue"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #2ecc71"
+            data-color="#2ecc71"
+            title="Green"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #f1c40f"
+            data-color="#f1c40f"
+            title="Yellow"
+          ></button>
+          <button
+            class="color-btn"
+            style="background-color: #9b59b6"
+            data-color="#9b59b6"
+            title="Purple"
+          ></button>
+        </div>
+        <div class="action-buttons">
+          <button id="undo-button">Undo Last Stroke (Global)</button>
+          <button id="redo-button">Redo</button>
+        </div>
+      </div>
+            <canvas id="drawing-canvas"></canvas>      
+      <div id="user-list"></div>
+         
+    </div>
+
+       
+    <script src="canvas.js"></script>
+       
+    <script src="websocket.js"></script>
+       
+    <script src="main.js"></script>
+     
+  </body>
+</html>
