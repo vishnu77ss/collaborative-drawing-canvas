@@ -8,3 +8,7 @@ yarn-error.log*
 
 # OS X files
 .DS_Store
+# Dependencies
+/package-lock.json
+/server/package-lock.json
+/server/node_modules/
